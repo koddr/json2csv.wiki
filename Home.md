@@ -4,7 +4,11 @@ There are general recommendations for **preparing** the input data, **examples**
 
 ## Input data
 
-This is the data that the parser will expect on the input to work successfully. Each `*.json` file can have any structure, but in the format of **a list of objects** and **must contain** a field with content (message) that needs to be filtered and qualified.
+This is the data that the parser will expect on the input to work successfully.
+
+### Folder with `*.json` files
+
+A folder can have any number of files: from one to infinity. The parser perfectly solves any number. Each `*.json` file can have any structure, but in the format of **a list of objects** and **must contain** a field with content (message) that needs to be filtered and qualified.
 
 For example, `./json_files/123-abc.json`:
 
@@ -26,10 +30,6 @@ For example, `./json_files/123-abc.json`:
   // ...
 ]
 ```
-
-### Folder with `*.json` files
-
-A folder can have any number of files: from one to infinity. The parser perfectly solves any number.
 
 ### Intents
 
