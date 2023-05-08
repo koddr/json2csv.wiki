@@ -18,13 +18,13 @@ For example, `./json_files/123-abc.json`:
     "user": "client",
     "created_at": "2022-09-08T08:30:43.944982+00:00",
     "type": "botrequest",
-    "message": "Good afternoon, my name is Viktor."
+    "message": "Hello, my name is Viktor."
   },
   {
     "user": "operator",
     "created_at": "2022-09-08T11:04:12.682817+00:00",
     "type": "botstate",
-    "message": "We're ready to tell you more about the educational courses."
+    "message": "What would you be interested in?"
   },
 
   // ...
@@ -41,7 +41,7 @@ Let's create a new JSON file with name `intents-file.json` and this structure fo
     "hi", "hello", "hey"
   ],
   "questions": [
-    "why", "what for", "where", "when"
+    "what", "why", "what for", "where", "when"
   ],
   "farewells": [
     "bye", "goodbye", "see you later"
