@@ -26,6 +26,12 @@ For example, `./json_files/123-abc.json`:
     "type": "botstate",
     "message": "What would you be interested in?"
   },
+  {
+    "user": "user",
+    "created_at": "2022-09-08T11:24:12.817682+00:00",
+    "type": "botrequest",
+    "message": "And what training programs do you have?"
+  },
 
   // ...
 ]
@@ -81,5 +87,24 @@ In this JSON structure:
   - `skip_suffixes` is a list of the suffixes;
   - `skip_words` is a list of the words;
 - values are list of the words (prefixes, suffixes) that must be skipped;
+
+## Output data
+
+This is the data that you get in the output after the parser works.
+
+### Folder with output CSV files
+
+After the parser works successfully, in the folder specified in the `-output` parameter, you will find CSV files with the following content:
+
+| message | intent |
+| - | - |
+| Hello, my name is Viktor. | greetings |
+| What would you be interested in? | questions |
+| And what training programs do you have? | questions |
+
+In this CSV structure:
+
+- `message` is a column with an original content from JSON file(s) (name will be taken from the `-content-field` option);
+- `intent` is a column with a qualified intent for the original content;
 
 [json2csv_link]: https://github.com/koddr/json2csv
